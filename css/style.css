@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=Lora:wght@400;600&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Lora", serif;
+  background-color: #0f172a;
+  color: white;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* TITRES */
+h1, h2, h3 {
+  font-family: "Roboto Condensed", sans-serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+h2 {
+  font-size: 26px;
+  color: #cbd5f5;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+/* BANNER */
+.banner {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+              url("../images/1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  text-align: center;
+}
+/* ===== TARIFS (NOUVEAU) ===== */
+
+.pricing-cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.pricing-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  width: 260px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Carte mise en avant */
+.popular {
+  border: 2px solid #3b82f6;
+  transform: scale(1.05);
+}
+
+/* Prix */
+.price {
+  font-size: 28px;
+  margin: 15px 0;
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+/* Liste */
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.pricing-card ul li {
+  margin: 10px 0;
+  color: #cbd5f5;
+}
+
+/* Banner tarifs */
+.banner2 {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+              url("../images/2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* BOUTONS */
+.btn-blue {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 280px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* SECTION */
+.apply-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* TABLE TARIFS */
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+.pricing-table th,
+.pricing-table td {
+  padding: 15px;
+  border-bottom: 1px solid #333;
+}
+
+.pricing-table th {
+  background-color: #1e293b;
+}
+
+.pricing-table tr:hover {
+  background-color: #1e293b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}

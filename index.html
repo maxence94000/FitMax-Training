@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <title>FitMax Training</title>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="banner">
+  <div class="container">
+    <h1>FitMax Training</h1>
+    <h2>Améliore ton physique et ta discipline.</h2>
+
+    <a href="tarifs.html" class="btn-blue">Programmes</a>
+    <a href="#" class="btn-blue" onclick="openForm()">Inscription</a>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div class="container">
+
+  <h1>Services</h1>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="images/2.jpg">
+      <h3>Musculation</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/3.jpg">
+      <h3>Nutrition</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/4.jpg">
+      <h3>Transformation</h3>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- POPUP TYPEFORM -->
+<div id="typeform-popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closeForm()">✕</span>
+
+    <div data-tf-live="01KN9B24VFSKG4X6T9CWNF95D4"></div>
+  </div>
+</div>
+
+<!-- SCRIPT TYPEFORM -->
+<script src="https://embed.typeform.com/next/embed.js"></script>
+
+<!-- SCRIPT JS -->
+<script>
+function openForm() {
+  document.getElementById("typeform-popup").style.display = "flex";
+}
+
+function closeForm() {
+  document.getElementById("typeform-popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
